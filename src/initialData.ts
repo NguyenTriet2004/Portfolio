@@ -88,7 +88,7 @@ export const initialPortfolioData: PortfolioData = {
       ],
       techTags: ["React", "Node.js", "Socket.io", "MongoDB"],
       colorTheme: "elearning",
-      demoUrl: "https://toanhocthaynguyen.vercel.app/",
+      demoUrl: "https://toanhocthaynguyen.pro.vn/",
       githubUrl: "https://github.com/NguyenTriet2004",
       imageUrl: projectThayNguyen
     }
